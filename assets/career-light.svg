@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 146" width="720" height="146" role="img" aria-label="헬스케어 백엔드에서 AI 에이전트 과정을 거쳐 AI Engineer로 이어진 경력" font-family="-apple-system,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#818b98"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0969da"/></marker></defs>
+<path d="M111 32H609" stroke="#d1d9e0" stroke-width="3"/>
+<text x="112.0" y="14" fill="#59636e" font-size="13" text-anchor="middle">2021.05 ~ 2024.06</text>
+<circle cx="112.0" cy="32" r="7" fill="#0969da"/>
+<rect x="1" y="52" width="222" height="92" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="112.0" y="79" fill="#1f2328" font-size="16" text-anchor="middle" font-weight="700">헬스케어 백엔드</text>
+<text x="112.0" y="103" fill="#59636e" font-size="13" text-anchor="middle">Java, Spring Boot</text>
+<text x="112.0" y="124" fill="#59636e" font-size="13" text-anchor="middle">진단 보조 AI 연동 API</text>
+<text x="360.0" y="14" fill="#59636e" font-size="13" text-anchor="middle">2025.07 ~ 2026.01</text>
+<circle cx="360.0" cy="32" r="7" fill="#0969da"/>
+<rect x="249" y="52" width="222" height="92" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="360.0" y="79" fill="#1f2328" font-size="16" text-anchor="middle" font-weight="700">AI 에이전트 과정</text>
+<text x="360.0" y="103" fill="#59636e" font-size="13" text-anchor="middle">LangGraph, vLLM, LoRA</text>
+<text x="360.0" y="124" fill="#59636e" font-size="13" text-anchor="middle">팀 프로젝트 3개</text>
+<text x="608.0" y="14" fill="#59636e" font-size="13" text-anchor="middle">2026.02 ~ 현재</text>
+<circle cx="608.0" cy="32" r="7" fill="#0969da"/>
+<rect x="497" y="52" width="222" height="92" rx="8" fill="#0969da" stroke="#0969da"/>
+<text x="608.0" y="79" fill="#ffffff" font-size="16" text-anchor="middle" font-weight="700">AI Engineer</text>
+<text x="608.0" y="103" fill="#d6e9ff" font-size="13" text-anchor="middle">멀티 에이전트, RAG, 평가</text>
+<text x="608.0" y="124" fill="#d6e9ff" font-size="13" text-anchor="middle">설계부터 배포까지</text>
+</svg>

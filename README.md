@@ -1,35 +1,119 @@
 # 전민우 · AI Engineer
 
 **흩어진 기존 시스템을 분석해 하나의 AI 서비스로 통합합니다.**
-헬스케어 백엔드 개발 3년 2개월을 거쳐, 지금은 멀티 에이전트와 문서 검색(RAG) 서비스를 설계부터 배포까지 맡고 있습니다.
 
-[Blog](https://velog.io/@walker/series)
+헬스케어 백엔드 개발을 거쳐, 지금은 멀티 에이전트와 문서 검색(RAG) 서비스를 설계부터 배포까지 맡고 있습니다.
 
-## 대표 프로젝트
+[블로그](https://velog.io/@walker/series) · [대표 코드](https://github.com/walker0625/multi-agent-router-enterprise-chatbot)
 
-### [멀티 에이전트 라우터 기업용 챗봇](https://github.com/walker0625/multi-agent-router-enterprise-chatbot)
+<table>
+<tr>
+<td align="center" width="25%"><h3>3단 라우팅</h3>키워드, 벡터, LLM으로<br>질문을 알맞은 Agent에 연결</td>
+<td align="center" width="25%"><h3>15GB → 5GB</h3>LoRA 3종을 모델 하나에<br>얹어 VRAM 절감</td>
+<td align="center" width="25%"><h3>7위 / 63팀</h3>2025 K-Intelligence<br>해커톤 최종 순위</td>
+<td align="center" width="25%"><h3>3년 2개월</h3>헬스케어 플랫폼<br>백엔드 개발</td>
+</tr>
+</table>
+
+## 걸어온 길
+
+<p>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
+<img src="assets/career-light.svg" width="100%" alt="2021년 5월부터 2024년 6월까지 헬스케어 백엔드, 2025년 7월부터 2026년 1월까지 AI 에이전트 과정, 2026년 2월부터 AI Engineer">
+</picture>
+</p>
+
+## 대표 프로젝트: [멀티 에이전트 라우터 기업용 챗봇](https://github.com/walker0625/multi-agent-router-enterprise-chatbot)
 
 실무에서 설계한 구조를 가상 회사 도메인으로 처음부터 다시 구현했습니다. API 키 없이 바로 실행할 수 있습니다.
 
-- 키워드, 벡터 유사도, LLM 판정의 3단 라우팅
-- 모호한 질문에는 되묻고, 두 영역에 걸친 질문은 두 Agent를 동시에 실행해 하나의 답변으로 통합
+<p>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/routing-dark.svg">
+<img src="assets/routing-light.svg" width="100%" alt="질문을 키워드 규칙, 벡터 유사도, LLM 판정 순서로 분류해 Agent 하나가 답하거나, Agent 둘을 동시에 실행하거나, 되묻는 구조">
+</picture>
+</p>
 
-<a href="https://github.com/walker0625/multi-agent-router-enterprise-chatbot"><img src="https://raw.githubusercontent.com/walker0625/multi-agent-router-enterprise-chatbot/main/docs/images/parallel.png" width="520" alt="두 Agent가 동시에 답하고 요약하는 화면"></a>
+| 문제 | 해결 |
+|---|---|
+| 모든 질문을 LLM으로 분류하면 느리고 비싸다 | 키워드와 벡터로 먼저 거르고, 남은 질문만 LLM이 판정 |
+| LLM이 스스로 매긴 확신도는 믿기 어렵다 | 점수 대신 예/아니오와 근거를 받아 판정 이유를 추적 |
+| 모호한 질문에 엉뚱한 답을 한다 | 답하기 전에 맞춤 질문을 제안해 되묻기 |
+| 한 질문이 두 영역에 걸친다 | 두 Agent를 동시에 실행해 하나의 답변으로 통합 |
 
-### 더 보기
+<table>
+<tr>
+<th width="50%">두 Agent의 답변을 하나로 통합</th>
+<th width="50%">모호한 질문에는 되묻기</th>
+</tr>
+<tr>
+<td valign="top"><img src="assets/parallel.png" alt="수행 Agent와 영업 Agent가 각각 답하고 아래에서 종합 요약하는 화면"></td>
+<td valign="top"><img src="assets/hitl.png" alt="모호한 질문에 맞춤 질문 3개와 찾을 영역을 제안하는 화면"></td>
+</tr>
+</table>
 
-| 프로젝트 | 내용 | 기술 |
-|---|---|---|
-| [K-Lingo](https://github.com/walker0625/k-lingo-ai-server) | XR 한국어 교육 플랫폼의 AI 서버. LoRA 3종을 모델 하나에 얹어 VRAM을 15GB에서 5GB로 절감 | LangGraph, vLLM, LoRA |
-| [K-Trip](https://github.com/walker0625/k-trip-agent-kt) | 로컬 LLM 기반 여행 가이드 Agent. 2025 K-Intelligence 해커톤 63개 팀 중 최종 7위 | Midm 2.0, Hybrid RAG, Qdrant |
-| [Kalantir](https://github.com/walker0625/kalantir-consulting-ai-agent) | 사내 DB, 웹, PDF를 분석해 컨설팅 리포트를 보내는 멀티 에이전트 | LangGraph, MCP, Qdrant |
+## 팀 프로젝트
 
-## 기술
+### [K-Lingo](https://github.com/walker0625/k-lingo-ai-server) · XR 한국어 교육 플랫폼의 AI 서버 (6인)
 
-- **Agent·LLM:** LangGraph, MCP, vLLM, Ollama, LoRA
-- **검색·평가:** Hybrid Search, Rerank, Azure AI Search, Databricks Vector Search, MLflow
-- **백엔드·인프라:** Python, FastAPI, Java, Spring Boot, Databricks, Azure, AWS, Docker
+<p>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/k-lingo-dark.svg">
+<img src="assets/k-lingo-light.svg" width="100%" alt="학습자의 음성, 필기, 글을 Supervisor가 문법, 맥락, 표현 Agent에 나누고 평가를 거쳐 피드백하는 흐름">
+</picture>
+</p>
 
-## 자격
+학습자 수준별 LoRA 3종을 모델 하나에 얹어 VRAM을 3분의 1로 줄였습니다.
 
-Databricks Certified Generative AI Engineer Associate · 빅데이터분석기사 · 정보처리기사 · SQLD
+<p>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/vram-dark.svg">
+<img src="assets/vram-light.svg" width="100%" alt="VRAM 사용량: 수준별 모델 3개 15GB, 모델 1개와 LoRA 3종 5GB">
+</picture>
+</p>
+
+### [K-Trip](https://github.com/walker0625/k-trip-agent-kt) · 외국인을 위한 한국 여행 가이드 Agent (3인)
+
+<p>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/k-trip-dark.svg">
+<img src="assets/k-trip-light.svg" width="100%" alt="질문과 사진의 의도를 분류하고 BM25와 벡터로 검색해 재정렬한 뒤 로컬 LLM이 답하는 흐름">
+</picture>
+</p>
+
+한국어 로컬 LLM(Midm 2.0)으로 만들어 2025 K-Intelligence 해커톤 63개 팀 중 최종 7위에 올랐습니다.
+
+### [Kalantir](https://github.com/walker0625/kalantir-consulting-ai-agent) · 기업 컨설팅 리포트를 보내는 멀티 에이전트 (3인)
+
+<p>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/kalantir-dark.svg">
+<img src="assets/kalantir-light.svg" width="100%" alt="DB, 웹, PDF 자료를 모아 벡터로 저장하고 전문가 Agent들이 인터뷰한 뒤 리포트를 작성해 메일로 보내는 흐름">
+</picture>
+</p>
+
+여러 전문가 역할의 Agent가 동시에 인터뷰하고, 그 결과를 리포트 하나로 종합합니다.
+
+## 프로젝트별로 쓴 기술
+
+| | 멀티 에이전트 라우터 | K-Lingo | K-Trip | Kalantir |
+|---|:---:|:---:|:---:|:---:|
+| 멀티 에이전트 | ✅ | ✅ | | ✅ |
+| LangGraph | ✅ | ✅ | | ✅ |
+| 벡터 검색(RAG) | ✅ | ✅ | ✅ | ✅ |
+| Hybrid 검색·재정렬 | ✅ | | ✅ | ✅ |
+| 로컬 LLM 서빙 | | ✅ | ✅ | |
+| LoRA 파인튜닝 | | ✅ | | |
+| MCP | | | | ✅ |
+| FastAPI | ✅ | ✅ | ✅ | ✅ |
+
+## 기술과 자격
+
+| 분야 | 기술 |
+|---|---|
+| **Agent·LLM** | LangGraph, MCP, vLLM, Ollama, LoRA |
+| **검색·평가** | Hybrid Search, Rerank, Azure AI Search, Databricks Vector Search, MLflow |
+| **백엔드** | Python, FastAPI, Java, Spring Boot |
+| **인프라** | Databricks, Azure, AWS, Docker |
+| **자격** | Databricks Certified Generative AI Engineer Associate, 빅데이터분석기사, 정보처리기사, SQLD |

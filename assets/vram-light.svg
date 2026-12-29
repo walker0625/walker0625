@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 78" width="720" height="78" role="img" aria-label="VRAM 사용량이 15GB에서 5GB로 줄어든 막대그래프" font-family="-apple-system,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#818b98"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0969da"/></marker></defs>
+<text x="176" y="22" fill="#1f2328" font-size="14" text-anchor="end">수준별 모델 3개</text>
+<rect x="190" y="1" width="440" height="32" rx="4" fill="#818b98"/>
+<text x="642.0" y="23" fill="#1f2328" font-size="16" text-anchor="start" font-weight="700">15GB</text>
+<text x="176" y="66" fill="#1f2328" font-size="14" text-anchor="end">모델 1개 + LoRA 3종</text>
+<rect x="190" y="45" width="147" height="32" rx="4" fill="#0969da"/>
+<text x="348.66666666666663" y="67" fill="#1f2328" font-size="16" text-anchor="start" font-weight="700">5GB</text>
+</svg>

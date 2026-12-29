@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 68" width="720" height="68" role="img" aria-label="K-Lingo 처리 흐름" font-family="-apple-system,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#818b98"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0969da"/></marker></defs>
+<rect x="1.0" y="1" width="124.4" height="66" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/><text x="63.2" y="31.0" fill="#1f2328" font-size="15" text-anchor="middle" font-weight="700">음성·필기·글</text><text x="63.2" y="51.0" fill="#59636e" font-size="12.5" text-anchor="middle">학습자 입력</text>
+<rect x="149.4" y="1" width="124.4" height="66" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/><text x="211.60000000000002" y="31.0" fill="#1f2328" font-size="15" text-anchor="middle" font-weight="700">Supervisor</text><text x="211.60000000000002" y="51.0" fill="#59636e" font-size="12.5" text-anchor="middle">작업 분배</text>
+<path d="M128.4 34H146.4" fill="none" stroke="#818b98" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="297.8" y="1" width="124.4" height="66" rx="8" fill="#0969da" stroke="#0969da"/><text x="360.0" y="31.0" fill="#ffffff" font-size="15" text-anchor="middle" font-weight="700">Agent 3개</text><text x="360.0" y="51.0" fill="#d6e9ff" font-size="12.5" text-anchor="middle">문법, 맥락, 표현</text>
+<path d="M276.8 34H294.8" fill="none" stroke="#818b98" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="446.20000000000005" y="1" width="124.4" height="66" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/><text x="508.40000000000003" y="31.0" fill="#1f2328" font-size="15" text-anchor="middle" font-weight="700">평가</text><text x="508.40000000000003" y="51.0" fill="#59636e" font-size="12.5" text-anchor="middle">세종학당 기준</text>
+<path d="M425.20000000000005 34H443.20000000000005" fill="none" stroke="#818b98" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="594.6" y="1" width="124.4" height="66" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/><text x="656.8000000000001" y="31.0" fill="#1f2328" font-size="15" text-anchor="middle" font-weight="700">피드백</text><text x="656.8000000000001" y="51.0" fill="#59636e" font-size="12.5" text-anchor="middle">수준별 응답</text>
+<path d="M573.6 34H591.6" fill="none" stroke="#818b98" stroke-width="1.6" marker-end="url(#a)"/>
+</svg>
