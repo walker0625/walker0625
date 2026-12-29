@@ -8,8 +8,8 @@
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>3단 라우팅</h3>키워드, 벡터, LLM으로<br>질문을 알맞은 Agent에 연결</td>
-<td align="center" width="25%"><h3>15GB → 5GB</h3>LoRA 3종을 모델 하나에<br>얹어 VRAM 절감</td>
+<td align="center" width="25%"><h3>3단 라우팅</h3>키워드, 벡터, LLM<br>순서로 질문 분류</td>
+<td align="center" width="25%"><h3>15GB → 5GB</h3>LoRA 3종으로<br>VRAM 절감</td>
 <td align="center" width="25%"><h3>7위 / 63팀</h3>2025 K-Intelligence<br>해커톤 최종 순위</td>
 <td align="center" width="25%"><h3>3년 2개월</h3>헬스케어 플랫폼<br>백엔드 개발</td>
 </tr>
