@@ -1,19 +1,30 @@
-# 전민우 · AI Engineer
+<p>
+<img src="assets/hero.svg" width="100%" alt="전민우, AI Engineer. 흩어진 기존 시스템을 분석해 하나의 AI 서비스로 통합합니다. 사내 AI 2종을 하나로 통합, 질문 연결 정확도 85.4%에서 최고 91.9%, 또 되묻는 비율 46.7%에서 3.3%, 자동 테스트 9개에서 264개">
+</p>
 
-**흩어진 기존 시스템을 분석해 하나의 AI 서비스로 통합합니다.**
+[블로그](https://velog.io/@walker/series) · [대표 코드](https://github.com/walker0625/multi-agent-router-enterprise-chatbot) · Databricks Certified Generative AI Engineer Associate
 
-헬스케어 백엔드 개발 3년 2개월을 거쳐, 지금은 멀티 에이전트와 문서 검색(RAG) 서비스를 설계부터 배포까지 맡고 있습니다.
+## 강점과 근거
 
-[블로그](https://velog.io/@walker/series) · [대표 코드](https://github.com/walker0625/multi-agent-router-enterprise-chatbot)
+대기업 고객사에서 따로 운영되던 AI 2종을 하나의 멀티 에이전트 서비스로 통합했습니다. AI 백엔드를 혼자 맡아 설계부터 배포까지 진행했고, 같은 구조를 공개 코드로 다시 구현했습니다.
 
-<table>
-<tr>
-<td align="center" width="25%"><h3>2종 → 1개</h3>따로 쓰던 사내 AI를<br>한 대화창으로 통합</td>
-<td align="center" width="25%"><h3>91.9%</h3>질문 연결 정확도<br>이전 85.4%</td>
-<td align="center" width="25%"><h3>3.3%</h3>또 되묻는 비율<br>이전 46.7%</td>
-<td align="center" width="25%"><h3>264개</h3>인수한 코드의 테스트<br>이전 9개</td>
-</tr>
-</table>
+| 강점 | 실무에서 한 일 | 결과 | 공개 코드 |
+|---|---|---|:---:|
+| **라우팅 설계** | 키워드, 벡터, LLM의 3단계로 질문 분류 | 정확도 85.4% → **최고 91.9%** | [보기](https://github.com/walker0625/multi-agent-router-enterprise-chatbot/tree/main/services/router/src/router_service/routing) |
+| **먼저 제안** | 요구사항에 없던 되묻기(HITL)를 제안해 구현 | 또 되묻는 비율 46.7% → **3.3%** | [보기](https://github.com/walker0625/multi-agent-router-enterprise-chatbot/blob/main/services/router/src/router_service/runner/hitl.py) |
+| **LLM 평가** | 실사용 로그 평가셋의 채점 오류를 찾아 다시 라벨링 | **약 3,200문항** 평가셋 정비 | [보기](https://github.com/walker0625/multi-agent-router-enterprise-chatbot/tree/main/eval) |
+| **보안·권한** | 서비스마다 다르던 인증을 공통 JWT로 통합 | **조직별 권한**에 맞는 문서만 검색 | [보기](https://github.com/walker0625/multi-agent-router-enterprise-chatbot/blob/main/services/sales-agent/src/sales_agent/permissions.py) |
+| **운영 추적** | 판단 근거, 토큰, 지연 시간을 처음부터 기록 | ID 하나로 **서버 3개** 추적 | [보기](https://github.com/walker0625/multi-agent-router-enterprise-chatbot/blob/main/packages/core/src/chatcore/logs.py) |
+| **인수·고도화** | 기존 AI 2종의 코드를 인수해 개선 | 자동 테스트 9개 → **264개** | |
+
+<p>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/impact-dark.svg">
+<img src="assets/impact-light.svg" width="100%" alt="질문 연결 정확도 85.4%에서 최고 91.9%, 또 되묻는 비율 46.7%에서 3.3%">
+</picture>
+</p>
+
+<sub>정확도는 고객 평가 문항 260개, 되묻는 비율은 개발 단계 평가 기준입니다.</sub>
 
 ## 걸어온 길
 
@@ -24,29 +35,9 @@
 </picture>
 </p>
 
-## 실무 성과: 사내 업무 AI 통합
-
-대기업 고객사에서 따로 운영되던 AI 2종을 하나의 멀티 에이전트 서비스로 통합했습니다. AI 백엔드를 혼자 맡아 설계부터 배포까지 진행했습니다.
-
-<p>
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/impact-dark.svg">
-<img src="assets/impact-light.svg" width="100%" alt="질문 연결 정확도 85.4%에서 최고 91.9%, 또 되묻는 비율 46.7%에서 3.3%">
-</picture>
-</p>
-
-| 한 일 | 결과 |
-|---|---|
-| 키워드, 벡터, LLM의 3단 라우팅 설계 | 질문을 알맞은 AI로 연결하는 정확도 85.4%에서 최고 91.9%로 향상 |
-| 요구사항에 없던 되묻기(HITL)를 먼저 제안해 구현 | 되물은 뒤 또 되묻는 비율 46.7%에서 3.3%로 감소 |
-| 서비스마다 다르던 인증을 공통 JWT로 통합 | 조직별 열람 권한에 맞는 문서만 검색 |
-| 기존 AI 2종의 코드를 인수해 고도화 | 자동 테스트 9개에서 264개로 확대 |
-
-<sub>정확도는 고객 평가 문항 260개, 되묻는 비율은 개발 단계 평가 기준입니다.</sub>
-
 ## 공개 코드: [멀티 에이전트 라우터 기업용 챗봇](https://github.com/walker0625/multi-agent-router-enterprise-chatbot)
 
-위 실무 구조를 가상 회사 도메인으로 처음부터 다시 구현했습니다. 고객사의 코드와 데이터는 들어 있지 않습니다. API 키 없이 바로 실행할 수 있습니다.
+실무에서 설계한 구조를 가상 회사 도메인으로 처음부터 다시 구현했습니다. 고객사의 코드와 데이터는 들어 있지 않습니다. API 키 없이 바로 실행할 수 있습니다.
 
 <p>
 <picture>
