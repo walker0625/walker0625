@@ -14,7 +14,7 @@
 - 키워드, 벡터 유사도, LLM 판정의 3단 라우팅
 - 모호한 질문에는 되묻고, 두 영역에 걸친 질문은 두 Agent를 동시에 실행해 하나의 답변으로 통합
 
-[![두 Agent가 동시에 답하고 요약하는 화면](https://raw.githubusercontent.com/walker0625/multi-agent-router-enterprise-chatbot/main/docs/images/parallel.png)](https://github.com/walker0625/multi-agent-router-enterprise-chatbot)
+<a href="https://github.com/walker0625/multi-agent-router-enterprise-chatbot"><img src="https://raw.githubusercontent.com/walker0625/multi-agent-router-enterprise-chatbot/main/docs/images/parallel.png" width="520" alt="두 Agent가 동시에 답하고 요약하는 화면"></a>
 
 ### 더 보기
 
