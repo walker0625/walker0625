@@ -2,16 +2,16 @@
 
 **흩어진 기존 시스템을 분석해 하나의 AI 서비스로 통합합니다.**
 
-헬스케어 백엔드 개발을 거쳐, 지금은 멀티 에이전트와 문서 검색(RAG) 서비스를 설계부터 배포까지 맡고 있습니다.
+헬스케어 백엔드 개발 3년 2개월을 거쳐, 지금은 멀티 에이전트와 문서 검색(RAG) 서비스를 설계부터 배포까지 맡고 있습니다.
 
 [블로그](https://velog.io/@walker/series) · [대표 코드](https://github.com/walker0625/multi-agent-router-enterprise-chatbot)
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>3단 라우팅</h3>키워드, 벡터, LLM<br>순서로 질문 분류</td>
-<td align="center" width="25%"><h3>15GB → 5GB</h3>LoRA 3종으로<br>VRAM 절감</td>
-<td align="center" width="25%"><h3>7위 / 63팀</h3>2025 K-Intelligence<br>해커톤 최종 순위</td>
-<td align="center" width="25%"><h3>3년 2개월</h3>헬스케어 플랫폼<br>백엔드 개발</td>
+<td align="center" width="25%"><h3>2종 → 1개</h3>따로 쓰던 사내 AI를<br>한 대화창으로 통합</td>
+<td align="center" width="25%"><h3>91.9%</h3>질문 연결 정확도<br>이전 85.4%</td>
+<td align="center" width="25%"><h3>3.3%</h3>또 되묻는 비율<br>이전 46.7%</td>
+<td align="center" width="25%"><h3>264개</h3>인수한 코드의 테스트<br>이전 9개</td>
 </tr>
 </table>
 
@@ -24,9 +24,29 @@
 </picture>
 </p>
 
-## 대표 프로젝트: [멀티 에이전트 라우터 기업용 챗봇](https://github.com/walker0625/multi-agent-router-enterprise-chatbot)
+## 실무 성과: 사내 업무 AI 통합
 
-실무에서 설계한 구조를 가상 회사 도메인으로 처음부터 다시 구현했습니다. API 키 없이 바로 실행할 수 있습니다.
+대기업 고객사에서 따로 운영되던 AI 2종을 하나의 멀티 에이전트 서비스로 통합했습니다. AI 백엔드를 혼자 맡아 설계부터 배포까지 진행했습니다.
+
+<p>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/impact-dark.svg">
+<img src="assets/impact-light.svg" width="100%" alt="질문 연결 정확도 85.4%에서 최고 91.9%, 또 되묻는 비율 46.7%에서 3.3%">
+</picture>
+</p>
+
+| 한 일 | 결과 |
+|---|---|
+| 키워드, 벡터, LLM의 3단 라우팅 설계 | 질문을 알맞은 AI로 연결하는 정확도 85.4%에서 최고 91.9%로 향상 |
+| 요구사항에 없던 되묻기(HITL)를 먼저 제안해 구현 | 되물은 뒤 또 되묻는 비율 46.7%에서 3.3%로 감소 |
+| 서비스마다 다르던 인증을 공통 JWT로 통합 | 조직별 열람 권한에 맞는 문서만 검색 |
+| 기존 AI 2종의 코드를 인수해 고도화 | 자동 테스트 9개에서 264개로 확대 |
+
+<sub>정확도는 고객 평가 문항 260개, 되묻는 비율은 개발 단계 평가 기준입니다.</sub>
+
+## 공개 코드: [멀티 에이전트 라우터 기업용 챗봇](https://github.com/walker0625/multi-agent-router-enterprise-chatbot)
+
+위 실무 구조를 가상 회사 도메인으로 처음부터 다시 구현했습니다. 고객사의 코드와 데이터는 들어 있지 않습니다. API 키 없이 바로 실행할 수 있습니다.
 
 <p>
 <picture>

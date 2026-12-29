@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 178" width="720" height="178" role="img" aria-label="질문 연결 정확도는 85.4%에서 최고 91.9%로, 또 되묻는 비율은 46.7%에서 3.3%로 바뀐 막대그래프" font-family="-apple-system,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#818b98"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0969da"/></marker></defs>
+<text x="132" y="34" fill="#1f2328" font-size="15" text-anchor="end" font-weight="700">질문 연결 정확도</text>
+<text x="132" y="54" fill="#59636e" font-size="12.5" text-anchor="end">높을수록 좋음</text>
+<text x="178" y="28" fill="#59636e" font-size="13" text-anchor="end">이전</text>
+<rect x="190" y="8" width="376" height="28" rx="4" fill="#818b98"/>
+<text x="577.76" y="28" fill="#1f2328" font-size="16" text-anchor="start">85.4%</text>
+<text x="178" y="64" fill="#59636e" font-size="13" text-anchor="end">이후</text>
+<rect x="190" y="44" width="404" height="28" rx="4" fill="#0969da"/>
+<text x="606.36" y="64" fill="#1f2328" font-size="16" text-anchor="start" font-weight="700">91.9%</text>
+<text x="132" y="138" fill="#1f2328" font-size="15" text-anchor="end" font-weight="700">또 되묻는 비율</text>
+<text x="132" y="158" fill="#59636e" font-size="12.5" text-anchor="end">낮을수록 좋음</text>
+<text x="178" y="132" fill="#59636e" font-size="13" text-anchor="end">이전</text>
+<rect x="190" y="112" width="205" height="28" rx="4" fill="#818b98"/>
+<text x="407.48" y="132" fill="#1f2328" font-size="16" text-anchor="start">46.7%</text>
+<text x="178" y="168" fill="#59636e" font-size="13" text-anchor="end">이후</text>
+<rect x="190" y="148" width="15" height="28" rx="4" fill="#0969da"/>
+<text x="216.52" y="168" fill="#1f2328" font-size="16" text-anchor="start" font-weight="700">3.3%</text>
+<path d="M1 92H719" stroke="#d1d9e0"/>
+</svg>
