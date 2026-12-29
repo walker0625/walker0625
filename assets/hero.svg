@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" width="720" height="350" role="img" aria-label="전민우, AI Engineer. 흩어진 기존 시스템을 분석해 하나의 AI 서비스로 통합합니다" font-family="-apple-system,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" width="720" height="350" role="img" aria-label="전민우, AI Engineer. 고객 현장의 흩어진 시스템을 하나의 AI 서비스로 통합합니다. FDE를 지향합니다" font-family="-apple-system,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1f44"/><stop offset="1" stop-color="#1457b8"/></linearGradient><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7cc4ff"/></marker></defs>
 <rect width="720" height="350" rx="14" fill="url(#g)"/>
 <text x="30" y="58" fill="#ffffff" font-size="34" text-anchor="start" font-weight="700">전민우</text>
 <text x="144" y="57" fill="#7cc4ff" font-size="22" text-anchor="start" font-weight="700">AI Engineer</text>
-<text x="30" y="104" fill="#ffffff" font-size="20" text-anchor="start" font-weight="700">흩어진 기존 시스템을 분석해</text>
+<text x="30" y="104" fill="#ffffff" font-size="20" text-anchor="start" font-weight="700">고객 현장의 흩어진 시스템을</text>
 <text x="30" y="132" fill="#ffffff" font-size="20" text-anchor="start" font-weight="700">하나의 AI 서비스로 통합합니다</text>
-<text x="30" y="166" fill="#c6d8f0" font-size="15" text-anchor="start">헬스케어 백엔드 3년 2개월 → 멀티 에이전트·RAG</text>
+<text x="30" y="166" fill="#7cc4ff" font-size="16" text-anchor="start">문제 발견부터 배포까지, FDE를 지향합니다</text>
 <rect x="436" y="36" width="92" height="48" rx="8" fill="none" stroke="#c6d8f0" stroke-width="1.5" stroke-dasharray="5 4"/>
 <text x="482" y="66" fill="#c6d8f0" font-size="16" text-anchor="middle">기존 AI</text>
 <path d="M532 60H552V100H574" fill="none" stroke="#7cc4ff" stroke-width="2" marker-end="url(#h)"/>

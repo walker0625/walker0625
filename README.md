@@ -1,21 +1,29 @@
 <p>
-<img src="assets/hero.svg" width="100%" alt="전민우, AI Engineer. 흩어진 기존 시스템을 분석해 하나의 AI 서비스로 통합합니다. 사내 AI 2종을 하나로 통합, 질문 연결 정확도 85.4%에서 최고 91.9%, 또 되묻는 비율 46.7%에서 3.3%, 자동 테스트 9개에서 264개">
+<img src="assets/hero.svg" width="100%" alt="전민우, AI Engineer. 고객 현장의 흩어진 시스템을 하나의 AI 서비스로 통합합니다. 문제 발견부터 배포까지, FDE를 지향합니다. 사내 AI 2종을 하나로 통합, 질문 연결 정확도 85.4%에서 최고 91.9%, 또 되묻는 비율 46.7%에서 3.3%, 자동 테스트 9개에서 264개">
 </p>
 
 [블로그](https://velog.io/@walker/series) · [대표 코드](https://github.com/walker0625/multi-agent-router-enterprise-chatbot) · Databricks Certified Generative AI Engineer Associate
 
-## 강점과 근거
+## 일하는 방식: FDE를 지향합니다
 
-대기업 고객사에서 따로 운영되던 AI 2종을 하나의 멀티 에이전트 서비스로 통합했습니다. AI 백엔드를 혼자 맡아 설계부터 배포까지 진행했고, 같은 구조를 공개 코드로 다시 구현했습니다.
+고객이 요청한 기능에서 멈추지 않고, 실제 문제를 찾아 배포와 인수인계까지 책임지는 **FDE**(Forward Deployed Engineer)를 지향합니다. 헬스케어 백엔드 3년 2개월의 경험 위에, 대기업 고객 과제에서 이렇게 일했습니다.
 
-| 강점 | 실무에서 한 일 | 결과 | 공개 코드 |
+<p>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/fde-dark.svg">
+<img src="assets/fde-light.svg" width="100%" alt="문제 발견, 빠른 검증, 시스템 연결, 구현과 배포, 평가와 개선, 인수인계로 이어지는 순서">
+</picture>
+</p>
+
+| 단계 | 고객 과제에서 한 일 | 결과 | 코드 |
 |---|---|---|:---:|
-| **라우팅 설계** | 키워드, 벡터, LLM의 3단계로 질문 분류 | 정확도 85.4% → **최고 91.9%** | [보기](https://github.com/walker0625/multi-agent-router-enterprise-chatbot/tree/main/services/router/src/router_service/routing) |
-| **먼저 제안** | 요구사항에 없던 되묻기(HITL)를 제안해 구현 | 또 되묻는 비율 46.7% → **3.3%** | [보기](https://github.com/walker0625/multi-agent-router-enterprise-chatbot/blob/main/services/router/src/router_service/runner/hitl.py) |
-| **LLM 평가** | 실사용 로그 평가셋의 채점 오류를 찾아 다시 라벨링 | **약 3,200문항** 평가셋 정비 | [보기](https://github.com/walker0625/multi-agent-router-enterprise-chatbot/tree/main/eval) |
-| **보안·권한** | 서비스마다 다르던 인증을 공통 JWT로 통합 | **조직별 권한**에 맞는 문서만 검색 | [보기](https://github.com/walker0625/multi-agent-router-enterprise-chatbot/blob/main/services/sales-agent/src/sales_agent/permissions.py) |
-| **운영 추적** | 판단 근거, 토큰, 지연 시간을 처음부터 기록 | ID 하나로 **서버 3개** 추적 | [보기](https://github.com/walker0625/multi-agent-router-enterprise-chatbot/blob/main/packages/core/src/chatcore/logs.py) |
-| **인수·고도화** | 기존 AI 2종의 코드를 인수해 개선 | 자동 테스트 9개 → **264개** | |
+| **문제 발견** | 요구사항에 없던 되묻기(HITL)를 먼저 제안 | 또 되묻는 비율 46.7% → **3.3%** | [보기](https://github.com/walker0625/multi-agent-router-enterprise-chatbot/blob/main/services/router/src/router_service/runner/hitl.py) |
+| **빠른 검증** | Databricks PoC의 AI 5개 항목 구현, 발표 참여 | **Databricks 채택**, 후속 과제로 연결 | |
+| **시스템 연결** | 따로 쓰던 AI 2종, 인증, 대화 기록 통합 | **대화창 하나**, 권한에 맞는 문서만 검색 | [보기](https://github.com/walker0625/multi-agent-router-enterprise-chatbot/blob/main/services/sales-agent/src/sales_agent/permissions.py) |
+| **구현·배포** | 문서 검색 AI의 화면부터 파이프라인까지 1인 개발 | **계획보다 7일 먼저** 개발 환경에 배포 | |
+| **평가·개선** | 3단 라우팅 설계 | 정확도 85.4% → **최고 91.9%** | [보기](https://github.com/walker0625/multi-agent-router-enterprise-chatbot/tree/main/services/router/src/router_service/routing) |
+| | 평가셋 **약 3,200문항** 정비, 판단 근거 기록 | ID 하나로 **서버 3개** 추적 | [보기](https://github.com/walker0625/multi-agent-router-enterprise-chatbot/tree/main/eval) |
+| **인수인계** | 설계 원칙과 결정 이력 **약 400건** 문서화 | 후임에게 가이드와 함께 전달 | [보기](https://github.com/walker0625/multi-agent-router-enterprise-chatbot/blob/main/docs/decisions.md) |
 
 <p>
 <picture>
